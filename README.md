@@ -1,16 +1,123 @@
-# React + Vite
+# SyntaxLens
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SyntaxLens is an AI-powered **code reviewing app** built with **React**, **Vite**, and **Monaco Editor**. It lets users write or paste code, choose a language, and get detailed code quality reviews using **Gemini API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+https://syntaxlens.onrender.com/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🔧 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🧠 AI-powered code reviews  
+- 🖋️ Supports multiple languages including JavaScript, Python, C++, and more  
+- 💡 Intelligent suggestions & improvement hints  
+- 🌓 Dark theme with Monaco code editor  
+- 📄 Markdown-based formatted display
+
+---
+
+## 📁 Folder Structure
+
+```
+
+SyntaxLens/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   └── ...
+├── .gitignore
+├── .env
+├── package.json
+├── vite.config.js
+├── README.md
+└── ...
+
+````
+
+---
+
+## 🛠️ Setup & Installation
+
+1. **Clone the repo**
+
+```bash
+git clone https://github.com/abishekak18/SyntaxLens.git
+````
+
+2. **Go into the project directory**
+
+```bash
+cd SyntaxLens
+```
+
+3. **Install dependencies**
+
+```bash
+npm install
+```
+
+4. **Create .env file**
+
+```bash
+touch .env
+```
+
+5. **Add your Gemini API key**
+
+Inside `.env`, paste:
+
+```env
+VITE_GEMINI_API_KEY=YOUR_API_KEY_HERE
+```
+
+---
+
+## 📦 Development
+
+To start in development mode:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 🧠 Environment Variables
+
+| Variable              | Description                           |
+| --------------------- | ------------------------------------- |
+| `VITE_GEMINI_API_KEY` | Your Gemini API key (client-side env) |
+
+---
+
+## 🧩 Deployment
+
+This project can be deployed as a **static site** on platforms like **Render**, **Netlify**, or **Vercel**.
+
+1. Push to GitHub
+2. Connect repo to Render
+3. Set environment variable `VITE_GEMINI_API_KEY`
+4. Set build command: `npm run build`
+5. Set publish directory: `dist`
+
+---
+
+## ❤️ Made With
+
+* React + Vite
+* Monaco Editor
+* Tailwind CSS
+* Gemini API (Google GenAI)
